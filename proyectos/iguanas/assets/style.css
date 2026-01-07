@@ -1,0 +1,100 @@
+body {
+    background-color: black;
+    margin: 0px;
+}
+
+h1,
+h2,
+i,
+p,
+span {
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 50;
+}
+
+.seccion1 {
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    font-family: sans-serif;
+    font-weight: 50;
+}
+
+span {
+    width: 5em 10em;
+    font-family: sans-serif;
+    font-weight: 50;
+}
+
+.imagen1 {
+    float: right;
+    width: 400px;
+}
+
+.main1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+.seccion2 {
+    background-color: #120E0B;
+}
+
+.carac {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.carac p {
+    margin: 0%;
+    font-size: 1em;
+}
+
+.titulo {
+    text-align: center;
+    padding: 40px 0px;
+    font-family: sans-serif;
+    font-weight: 50;
+}
+
+.iconos {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.seccion3 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.seccion3 img {
+    width: 200px;
+    height: auto;
+}
+
+footer {
+    background-color: #120E0B;
+    margin: 0px;
+    padding: 5px 0px 5px 0px;
+    text-align: center;
+}
